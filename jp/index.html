@@ -337,7 +337,7 @@ Object.assign(US_ICONS,{
 114:`<rect x="8" y="12" width="44" height="40" rx="2"/><path d="M14 22h30M14 30h30M14 38h20"/>${T(54,14,14,'!!')}${T(30,62,9,'QUIZ')}`,
 115:`<rect class="f" x="4" y="30" width="20" height="26" rx="2"/><rect class="f" x="22" y="26" width="20" height="30" rx="2" opacity=".75"/><rect class="f" x="40" y="34" width="20" height="22" rx="2" opacity=".55"/>${T(32,18,16,'???')}`,
 116:`<rect x="6" y="8" width="52" height="34" rx="3"/><path d="M26 50h12M32 42v8"/><path stroke-width="3" d="M24 18l16 16M40 18L24 34"/><path class="f" d="M8 56c0-6 6-8 12-8h24c6 0 12 2 12 8z" opacity=".6"/>${T(48,16,6,'ZZ')}`,
-117:`<circle class="f" cx="22" cy="24" r="16"/><path class="k" stroke-width="3" d="M22 24V14M22 24h-8"/>${T(50,20,11,'8AM')}<path d="M38 36h22v20H38z"/><path d="M42 44l3 3 5-6M50 44l3 3 5-6"/>${T(22,58,9,'×45')}`,
+117:`${clock(22,26,16,'M0 0v-11','M0 0l0 0')}<path stroke-width="3" d="M22 26v-11"/><path class="f" d="M22 26V10a16 16 0 0 1 14 8z"/>${T(50,30,12,'+15')}${fig(48,40,.5)}`,
 118:`${paper(8,6,34,48)}<path class="k" d="M14 20h20M14 28h20M14 36h14"/><path stroke-width="2.6" d="M14 26c6 2 10-2 16 2"/><path stroke-width="3" d="M58 6L40 40"/><path class="f" d="M40 40l-4 8 6-5z"/>`,
 119:`${fig(16,22)}<rect x="30" y="8" width="30" height="22" rx="1"/><path d="M45 30v6"/><path d="M34 14h22M34 20h14"/>${T(45,52,14,'...')}${drop(28,14,1)}`,
 120:`<rect x="6" y="8" width="52" height="44" rx="3"/><path class="f" d="M6 8h52v8H6z"/>${T(32,32,8,'CLASS FULL')}${T(32,46,11,'#37')}`,
@@ -422,6 +422,7 @@ Object.assign(US_ICONS,{
 199:`${phone(14,4,36,54)}<path class="f" d="M20 12h24v18H20z"/><path class="kf" d="M28 16l4-2 4 2-4 2z"/><path class="kf" d="M30 22h4v6h-4z"/>${T(32,46,12,'+99')}`,
 200:`<path class="f" d="M8 30L32 10l24 20v26H8z"/><path class="kf" d="M26 56V42h12v14z"/><path class="kf" d="M28 22c-2-4 4-6 4-1 0-5 6-3 4 1-1 3-4 5-4 5s-3-2-4-5z"/>${spk(6,10,4)}${spk(58,12,3)}<path d="M2 56h60"/>`,
 });
+US_ICONS[150]=US_ICONS[134];
 
 // 英国版图标：能复用美国版的直接用 US_ICONS，英国特有的另画（64×64，f 实心金，k 深色描线，kf 深色填充，tk 深色字）
 const U=US_ICONS;
@@ -504,7 +505,7 @@ const UK_ICONS={
 75:U[62],
 76:`<path class="f" d="M20 8h24l14 12-6 8-6-4v34H18V24l-6 4-6-8z"/><path class="k" d="M18 32h28M18 42h28M18 52h28M32 8v50"/>${snow(56,50,5)}${snow(8,48,4)}`,
 77:`<path class="f" d="M10 12l11 11h22l11-11-2 18c-2 10-12 22-20 27-8-5-18-17-20-27z"/><path class="k" d="M20 34l12 8 12-8"/><circle class="kf" cx="24" cy="30" r="2.2"/><circle class="kf" cx="40" cy="30" r="2.2"/><circle class="kf" cx="32" cy="52" r="2.6"/>${T(57,12,11,'!!')}<path class="f" d="M8 2a5 5 0 1 0 5 7 4 4 0 0 1-5-7z"/>`,
-78:`${gullW(26,18,1)}<path class="f" d="M45 18l15-3-5 13z"/><path class="k" d="M48 18l9-2"/>${T(16,54,13,'?!')}<path d="M34 60c4-6 12-6 16 0" />`,
+78:`<rect class="f" x="6" y="12" width="52" height="36" rx="3"/>${T(32,28,8,'SORRY WE','tk')}${T(32,39,8,'MISSED YOU','tk')}<path d="M18 56h28"/>`,
 79:U[61],
 80:`<rect x="6" y="6" width="24" height="46" rx="4"/><path d="M14 46h8"/>${T(18,30,10,'111')}<rect class="f" x="36" y="20" width="24" height="10" rx="5" transform="rotate(-30 48 25)"/><path class="k" d="M44 31l6-11" /><circle class="f" cx="47" cy="46" r="8"/><path class="k" d="M41 46h12"/>${T(47,63,8,'×2')}`,
 81:`<rect x="14" y="6" width="36" height="36" rx="2"/><path d="M14 24h36M32 6v36"/><rect class="f" x="4" y="42" width="56" height="6" rx="1"/><g class="f"><circle cx="9" cy="14" r="2"/><circle cx="7" cy="22" r="3"/><circle cx="11" cy="30" r="2.4"/><circle cx="7" cy="37" r="1.6"/><circle cx="55" cy="10" r="1.8"/><circle cx="57" cy="18" r="2.8"/><circle cx="54" cy="26" r="1.6"/></g>${T(32,61,9,'MOULD')}`,
@@ -674,7 +675,7 @@ const AU_ICONS={
 116:`<path class="f" d="M10 40c6-14 22-22 36-14l8-8-2 12c4 2 6 6 6 10-14 6-34 8-48 0z"/><circle class="kf" cx="20" cy="36" r="1.8"/><path class="k" d="M14 42c10 2 24 2 36-2"/><path d="M2 54c6-3 10 3 16 0s10 3 16 0 10 3 16 0 6 3 12 0"/><path d="M48 14c-2-6 4-10 4-10M54 14c2-6-2-10-2-10"/>`,
 117:`<path class="f" d="M6 24C6 12 18 4 32 4s26 8 26 20c-6-4-10-4-13 0-4-4-9-4-13 0-4-4-9-4-13 0-3-4-7-4-13 0z"/><path stroke-width="1.6" d="M6 24l22 18M19 24l10 18M32 24v18M45 24l-10 18M58 24L36 42"/>${fig(32,40,.5)}`,
 118:K[118],
-119:`${piggy('SUPER')}`.replace('>SUPER<','>$$$<'),
+119:`${star(32,10,6)}${star(14,30,6)}${star(48,28,5)}${star(32,52,7)}${star(40,38,3)}`,
 120:U[100].replace('>100<','>120<'),
 };
 
@@ -721,7 +722,7 @@ const CA_ICONS={
 31:`<circle class="f" cx="32" cy="44" r="15"/><circle class="f" cx="32" cy="19" r="10"/><circle class="kf" cx="28" cy="17" r="1.6"/><circle class="kf" cx="36" cy="17" r="1.6"/><path class="kf" d="M32 20l7 2-7 2z"/><circle class="kf" cx="32" cy="38" r="1.6"/><circle class="kf" cx="32" cy="46" r="1.6"/><path stroke-width="2.4" d="M18 38L6 30M46 38l12-8"/>`,
 32:K[27],
 33:U[126],
-34:`${[14,32,50].map(x=>`<circle class="f" cx="${x}" cy="26" r="10"/>${star(x,26,5.5,'kf')}<path class="f" d="M${x-6} 34l-2 12 6-4 6 4-2-12z"/>`).join('')}<path d="M4 56h56"/>`,
+34:`<path class="f" d="M14 14h36c8 0 12 10 10 22-1 6-8 8-12 2l-4-6H20l-4 6c-4 6-11 4-12-2-2-12 2-22 10-22z"/><path class="k" stroke-width="3" d="M16 24h10M21 19v10"/><circle class="kf" cx="42" cy="22" r="2.6"/><circle class="kf" cx="48" cy="28" r="2.6"/><path d="M8 50h48M14 56h36"/>`,
 35:`<path class="f" d="M2 56L24 16l10 16 8-10 20 34z"/><path class="k" d="M24 16l-6 11 6-3 5 3z"/><rect class="f" x="44" y="4" width="16" height="11" rx="2"/><circle class="kf" cx="52" cy="9.5" r="2"/>`,
 36:`<rect class="f" x="6" y="18" width="52" height="28" rx="4"/><circle class="kf" cx="48" cy="40" r="5"/><path class="kf" d="M45 44l-2 8 5-3 5 3-2-8z"/>${T(26,37,13,'2 YR','tk')}`,
 37:`<path stroke-width="4" d="M18 34l-5-18M25 34l-1-22M32 34l3-20M39 34l4-18M46 34l7-16"/><path class="f" d="M12 30c8 5 32 5 40 0v6H12z"/><path class="f" d="M6 34h52c0 14-12 22-26 22S6 48 6 34z"/><circle class="kf" cx="22" cy="42" r="2"/><circle class="kf" cx="34" cy="46" r="2"/><circle class="kf" cx="44" cy="40" r="2"/>`,
@@ -838,7 +839,7 @@ const JP_ICONS={
 21:`<path class="f" d="M6 10h52a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H28l-10 10V42H6a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z"/>${T(32,24,8,'お世話に','tk')}${T(32,35,8,'なっております','tk')}`,
 22:`<rect class="f" x="4" y="14" width="56" height="36" rx="4"/>${T(32,30,12,'学割','tk')}${T(32,43,10,'-¥1000','tk')}`,
 23:U[12],
-24:`${T(32,22,16,'124')}${T(32,34,8,'CREDITS')}<path stroke-width="4" d="M20 46l8 8 16-14"/>`,
+24:`${clock(20,24,14,'M0 0v-10','M0 0l8 4')}${T(48,30,14,'5限')}${T(32,58,9,'90 MIN')}`,
 25:`${clock(32,28,20,'M0 0l-12-7','M0 0v16')}${T(32,62,9,'10 – 18')}`,
 26:K[70],
 27:`<rect class="f" x="8" y="8" width="48" height="48" rx="4"/>${T(32,44,30,'漢','tk')}`,
@@ -968,7 +969,7 @@ const ACH=[
 [21,'class','敬语地狱','给教授写邮件，光是开头的敬语就查了半小时。',73.4],
 [22,'class','学生证打折','用学生证买了学割，省了一千日元。',68.0],
 [23,'class','课堂沉默','老师提问后，全班安静得能听见空调声。',76.2],
-[24,'class','学期末的单位','算了三遍学分，确认够毕业才敢松口气。',47.0],
+[24,'class','第五限','一节课九十分钟，第五限上完天都黑了。',47.0],
 
 [25,'major','研究室 Core Time','【理工】研究室规定早十点到晚六点必须在，周末也有人。',19.4],
 [26,'major','实验做到末班车','【理工】实验做完一看表，末班电车已经开走了。',21.8],
