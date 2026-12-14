@@ -555,7 +555,7 @@ const roo=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path stro
 const opera=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path class="f" d="M4 28C6 14 14 4 26 0c-6 8-8 18-8 28z"/><path class="f" d="M18 28c2-12 10-22 20-26-4 8-6 18-6 26z"/><path class="f" d="M32 28c2-10 8-18 18-22-4 6-5 14-5 22z"/><rect class="f" x="0" y="28" width="56" height="5"/></g>`;
 const fw=(x,y,r)=>`<path stroke-width="1.8" d="M${x} ${y-r}v${r*.6}M${x} ${y+r}v${-r*.6}M${x-r} ${y}h${r*.6}M${x+r} ${y}h${-r*.6}M${x-r*.7} ${y-r*.7}l${r*.4} ${r*.4}M${x+r*.7} ${y+r*.7}l${-r*.4} ${-r*.4}M${x+r*.7} ${y-r*.7}l${-r*.4} ${r*.4}M${x-r*.7} ${y+r*.7}l${r*.4} ${-r*.4}"/>`;
 const piggy=(t)=>`<path class="f" d="M10 30c0-10 10-16 22-16 6 0 10 1 14 4l8-4-2 9c4 3 6 6 6 9h4v8h-5c-2 4-5 6-9 8v8h-8v-6H24v6h-8v-9c-4-3-6-8-6-11z"/><circle class="kf" cx="46" cy="27" r="1.8"/><rect class="kf" x="26" y="16" width="12" height="3" rx="1.5"/>${T(32,40,8,t,'tk')}`;
-const ICONS={
+const AU_ICONS={
 1:`<path class="f" d="M10 30c0-8 6-12 12-12h6l6-8 4 2-2 8c4 2 6 6 6 10v18h-6V38H22v10h-6V36c-4 0-6-3-6-6z"/><circle class="kf" cx="34" cy="16" r="1.4"/><path class="f" d="M38 14l6 2-6 2z"/><rect x="44" y="34" width="16" height="22" rx="2"/><path d="M48 34v-4h8v4"/>${T(52,12,12,'?')}`,
 2:`${snow(14,18,10)}<path stroke-width="2.6" d="M28 32h10M34 28l4 4-4 4"/><circle class="f" cx="50" cy="32" r="7"/><path d="M50 20v4M50 40v4M38 32h0M58 32h4M42 24l2 2M56 38l2 2M58 24l-2 2M42 40l2-2"/>${T(14,54,9,'JUL')}${T(50,54,9,'JUL')}`,
 3:U[101].replace('>NY<','>SYD<'),
@@ -677,6 +677,8 @@ const ICONS={
 119:`${piggy('SUPER')}`.replace('>SUPER<','>$$$<'),
 120:U[100].replace('>100<','>120<'),
 };
+
+const ICONS=AU_ICONS;
 
 const CATS=[
 ['land','初来乍到'],['class','课堂生存'],['major','专业限定'],['food','舌尖澳洲'],['money','钱包保卫战'],
